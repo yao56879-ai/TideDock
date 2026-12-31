@@ -1,0 +1,9 @@
+* text=auto
+*.rs text eol=lf
+*.lock text eol=lf
+*.toml text eol=lf
+*.cmd text eol=crlf
+*.cs text eol=crlf
+*.ico binary
+*.jpg binary
+*.png binary
