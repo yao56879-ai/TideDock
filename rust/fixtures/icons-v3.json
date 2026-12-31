@@ -1,0 +1,7 @@
+[
+  {"Id":"sys:pc","Name":"此电脑","Divider":false,"Picture":null},
+  {"Id":"sys:desktop","Name":"桌面文件","Divider":false,"Picture":null},
+  {"Id":"file:C:\\Windows\\explorer.exe","Name":"文件资源管理器","Divider":true,"Picture":null},
+  {"Id":"sys:settings","Name":"系统设置","Divider":false,"Picture":null},
+  {"Id":"sys:bin","Name":"回收站","Divider":false,"Picture":null}
+]

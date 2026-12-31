@@ -1,8 +1,8 @@
-# 潮汐 Dock · 3.6.1
+# 潮汐 Dock
 
 Windows 右侧悬浮应用栏。白天、傍晚和夜间各有四种天气场景。双屏分别显示海岸列车与灯塔边的 GPT 龙娘，侧栏和菜单会随场景换色。
 
-**[下载经典版 3.6.1 · Windows x64](https://github.com/yao56879-ai/TideDock/releases/download/v3.6.1/TideDock-v3.6.1-windows-x64.zip)**　·　[使用指南](使用指南.md)
+**[下载 Rust 4.0.0 · Windows x64](https://github.com/yao56879-ai/TideDock/releases/download/v4.0.0/TideDock-v4.0.0-windows-x64.zip)**　·　[经典版 3.6.1](https://github.com/yao56879-ai/TideDock/releases/download/v3.6.1/TideDock-v3.6.1-windows-x64.zip)　·　[使用指南](使用指南.md)
 
 ![主屏的列车与四种天气、三个时段](docs/railway.jpg)
 
@@ -12,10 +12,13 @@ Windows 右侧悬浮应用栏。白天、傍晚和夜间各有四种天气场景
 
 > 第一次启动会更换桌面背景、联动系统配色，并在有「桌面文件」入口时收起原桌面图标。请预先保留原壁纸。右键选择「退出潮汐 Dock」会恢复由程序收起的图标和调整过的配色，保留最后的壁纸。程序不移动原文件，不配置开机启动。
 
+![白天、傍晚和夜间的右键菜单示意](docs/menu.png)
+
 ## 版本与编译
 
 普通用户可直接下载 [Releases](https://github.com/yao56879-ai/TideDock/releases) 中的 Windows x64 ZIP。GitHub 自动生成的 Source code 归档用于自行编译。请保留便携包内的目录结构。
 
+- **[4.0.0 · Rust](rust)** 使用原生 Win32 窗口、GDI+ 与 Windows Shell。使用 Rust 2024 Edition、GNU x64 工具链及 MinGW-w64 的 windres、as 和 dlltool。在 Windows 命令行运行 `rust\build.cmd`，脚本先运行单元测试，再生成发布版。首次构建需要获取 Cargo.lock 锁定的依赖。
 - **[3.6.1 · C#](classic)** 基于 Windows Forms 和 .NET Framework。Windows x64 安装 .NET Framework 4.8 及其编译工具后，运行 `classic\build.cmd`。
 
 编译结果放在仓库根目录的 `Dock\TideDock.exe`。请使用单独的工作目录，构建脚本会写入该文件。运行时，`Dock` 与「海岸四时」需保持同级。两版共用单实例信号，切换前先退出上一版。
